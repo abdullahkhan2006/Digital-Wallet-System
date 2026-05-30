@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+    <title>Transfer Money - Digital Wallet</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .transfer-box {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            width: 360px;
+            box-shadow: 0px 10px 25px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #1e3c72;
+        }
+
+        input[type="text"],
+        input[type="number"] {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            outline: none;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 10px;
+            background: #1e3c72;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 10px;
+            font-size: 16px;
+        }
+
+        input[type="submit"]:hover {
+            background: #16325c;
+        }
+
+        .note {
+            font-size: 12px;
+            color: gray;
+            margin-bottom: 10px;
+        }
+
+        a {
+            display: block;
+            margin-top: 15px;
+            font-size: 12px;
+            color: #1e3c72;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="transfer-box">
+
+    <h2>💸 Transfer Money</h2>
+
+    <div class="note">
+        Send money securely to another user
+    </div>
+
+    <form action="transfer" method="post">
+
+        <input type="text" name="receiver" placeholder="Receiver Email" required>
+
+        <input type="number" name="amount" placeholder="Amount" required>
+
+        <input type="submit" value="Send Money">
+
+    </form>
+
+    <a href="dashboard.html">← Back to Dashboard</a>
+
+</div>
+
+</body>
+</html>
